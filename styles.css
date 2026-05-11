@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+}
+
+.container {
+  width: 85%;
+  margin: 40px auto;
+}
+
+/* Heading */
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 35px;
+  font-size: 38px;
+}
+
+/* Separate Visible Boxes */
+
+.summary-box,
+.form-box,
+.table-box {
+  background: #ffffff;
+  border: 2px solid #dbe4f0;
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.summary-box:hover,
+.form-box:hover,
+.table-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Section Titles */
+
+.summary-box h2,
+.form-box h2,
+.table-box h2 {
+  margin-top: 0;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+/* Summary Panel */
+
+.summary-box h3 {
+  color: #2563eb;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.summary-box p {
+  font-size: 18px;
+  color: #475569;
+}
+
+/* Form Styling */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+input,
+select,
+textarea {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  background: #f8fafc;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: white;
+}
+
+/* Buttons */
+
+button {
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+table th {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+  font-size: 15px;
+}
+
+table td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+  background: white;
+}
+
+table tr:hover td {
+  background: #f8fafc;
+}
